@@ -2,7 +2,6 @@ public class OperadoresYCondicionales {
 
     public static void main(String[] args) {
 
-
         //Operadores de comparacion
         //Devuelven verdadero o falso
 
